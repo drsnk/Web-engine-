@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --metro-canvas: #f4f4f6;
+  --metro-surface: #ffffff;
+  --metro-tile: #e6e7ec;
+  --metro-text: #111111;
+  --metro-muted: #5a5d64;
+  --metro-accent: #0078d7;
+  --metro-accent-fg: #ffffff;
+  --metro-secondary: #008272;
+  --metro-border: #cccccc;
+  --metro-success: #107c10;
+  --metro-warning: #d83b01;
+  --metro-danger: #a80000;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0px !important;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Plus Jakarta Sans", sans-serif;
+  background-color: var(--metro-canvas);
+  color: var(--metro-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}

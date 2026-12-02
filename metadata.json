@@ -1,0 +1,6 @@
+{
+  "name": "MetroForge Web App Engine",
+  "description": "A local-first web application engine and backend template with Windows 8 Metro theme categorization, multi-layer compositing, 2D rigid-body physics, local database storage, and one-click team deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
